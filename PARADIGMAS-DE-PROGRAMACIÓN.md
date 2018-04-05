@@ -1,4 +1,4 @@
-**# PARADIGMAS DE PROGRAMACIÓN**
+**PARADIGMAS DE PROGRAMACIÓN**
 ***
 
 * Programación Dirigida por Eventos
@@ -7,4 +7,5 @@
 * Programación Funcional
 * Programación Lógica
 * Programación Dinámica
+
 
