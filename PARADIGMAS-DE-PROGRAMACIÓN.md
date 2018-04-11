@@ -44,6 +44,48 @@
 ***
 ## Programación Procedimental
 
+***
+## Programación Funcional
+> Está centrada en funciones. En este esquema, la función siempre representará la relación entre una entrada y una salida, tal como en matemáticas, en las que tienes que si a una función introduces un valor X, obtendrás como resultado un valor Y.
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/PF_Funciones.png">
+> </div>
+> los lenguajes de programación puramente funcionales tienen algunas características que los hacen tan únicos:
+> * * No hay ciclos. La programación funcional hace uso de la recursividad, que como ya vimos, es una herramienta muy poderosa cuando de expresar problemas se trata.
+
+> * * No hay variables ni asignaciones… o bueno, mejor dicho: inmutabilidad. Una vez que un valor ha sido establecido y almacenado este no puede ser cambiado a lo largo de la ejecución del programa del bloque del programa en el que fue definido.
+
+> * * No tienen estados, evita los efectos colaterales. En la programación funcional, el llamar a una función multiples veces con las mismas entrdas siempre devolverá los mismos resultados, estos no se verán influenciados por condiciones externas o estados almacenados previamente.
+
+> Las grandes ventajas de usar la programación funcional son:
+> * * El poder ejecutar nuestros programas en entornos que favorecen la ejecución paralela, por aquello de que no existe la posibilidad de que el resultado de una función se vea afectada por elementos externos a ella.
+
+> * * Y en general un código más reducido, puesto que se le especifica al programa qué es lo que tiene que hacer y no cómo hacerlo.
+
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Diferencia_PF.png">
+> </div>
+> Éstos son algunos de los lenguajes que abarcan este tipo de programación:
+
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Lenguajes_PF.png">
+> </div>
+***
+## Programacón Lógica
+
+> Se basa en la declaración de hechos y reglas que permiten ir creando lo que para nosotros sería el conocimiento.
+> La ecuación de Robert Kowalski establece la idea esencial de la programación lógica:
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Formula_PL.png">
+> </div>
+
+
+
+
+
+
+
+
 
 
 
