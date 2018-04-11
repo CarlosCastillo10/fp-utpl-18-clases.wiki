@@ -43,7 +43,17 @@
 > </div>
 ***
 ## Programación Procedimental
+> La programación procedimental consiste en basarse de un número muy bajo de expresiones repetidas, englobarlas todas en un procedimiento o función y llamarlo cada vez que tenga que ejecutarse.
 
+> Utilizar este tipo de programación puede resultar muy útil a la hora de programar grandes proyectos, ya que se crea una inmensa biblioteca de funciones especiales para procedimientos utilizados con frecuencia dentro del programa.
+
+> ### -->Ventajas:
+> * Los errores son fáciles de detectar
+> * Búsqueda más exacta de los errores
+> * Son menos frecuentes los errores
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Paragima_Procedimental.png">
+> </div>
 ***
 ## Programación Funcional
 > Está centrada en funciones. En este esquema, la función siempre representará la relación entre una entrada y una salida, tal como en matemáticas, en las que tienes que si a una función introduces un valor X, obtendrás como resultado un valor Y.
@@ -78,7 +88,7 @@
 > <div align="center">
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Formula_PL.png">
 > </div>
-###   =>Características:
+###   -->Características:
 > * Unificación de términos
 > * Mecanismos de inferencia automática
 > * Recursión como estructura de control básica
@@ -92,6 +102,19 @@
 > <div align="center">
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Lenguajes_PL.png">
 > </div>
+***
+## Programación Dinámica
+> La programación dinámica es un enfoque general para la solución de problemas en los que es necesario tomar decisiones en etapas sucesivas. Las decisiones tomadas en una etapa condicionan la evolución futura del sistema, afectando a las situaciones en las que el sistema se encontrará en el futuro, y a las decisiones que se plantearán en el futuro.
+
+> La programación dinámica es un método para reducir el tiempo de ejecución de un algoritmo.
+
+> Para la resolución de problemas mediante esta técnica se necesita separar el problema por etapas en la cual se necesita una serie de estados (decisiones)  para tomar la decisión optima para las etapas futuras.
+
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/ProgramacionDinamica2.0.png">
+> </div> 
+
+***
 
 
 
