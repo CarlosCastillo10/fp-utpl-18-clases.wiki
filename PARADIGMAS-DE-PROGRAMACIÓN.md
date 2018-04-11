@@ -116,6 +116,51 @@
 
 ***
 
+## BIBLIOGRAFÍA
+> Campos, O. (2011). Introducción a la programación dirigida por eventos. Genbetadev.com. Recuperado 11 Abril 2018, a partir de https://www.genbetadev.com/paradigmas-de-programacion/introduccion-a-la-programacion-dirigida-por-eventos
+
+> Programación dirigida por eventos. (2013). prezi.com. Recuperado 11 Abril 2018, a partir de https://prezi.com/lijgsvjo7hfe/programacion-dirigida-por-eventos/
+
+> Programación dirigida por eventos. Los diccionarios y las enciclopedias sobre el Académico. Recuperado 11 Abril 2018, a partir de http://www.esacademic.com/dic.nsf/eswiki/960971#sel
+
+> Izquierdo, L. Mmc.geofisica.unam.mx. Recuperado 11 Abril 2018, a partir de http://mmc.geofisica.unam.mx/acl/MaterialCursos/POO-Java/POO_0.pdf
+
+> Gonzalez, A. Que es P.O.O. PROGRAMACION ORIENTADA A OBJETOS. Recuperado 11 Abril 2018, a partir de https://algonzalezpoo.wordpress.com/que-es-poo/
+
+>  Alvarez, M. (2001). Qué es la programacion orientada a objetos. DesarrolloWeb.com. Recuperado 11 Abril 2018, a partir de https://desarrolloweb.com/articulos/499.php
+
+> Mosqueira, E. Quegrande.org. Recuperado 11 Abril 2018, a partir de http://quegrande.org/apuntes/EI/1/EDI/teoria/07-08/tad_-_introduccion.pdf
+
+> Becerro, R. (2016). Qué es la programación funcional y por qué deberías usarla - Paradigma. Paradigma. Recuperado 11 Abril 2018, a partir de https://www.paradigmadigital.com/dev/la-programacion-funcional-deberias-usarla/
+
+> Díaz, E. (2012). Qué es la Programación Funcional? - La Sombra de Dijkstra. Programando.org. Recuperado 11 Abril 2018, a partir de http://www.programando.org/blog/2012/11/que-es-la-programacion-funcional/
+
+> La programación funcional. That C# guy. Recuperado 11 Abril 2018, a partir de https://thatcsharpguy.com/tv/funcional/
+> Rivadeneira, G. (2008). Ucasal.edu.ar. Recuperado 11 Abril 2018, a partir de https://www.ucasal.edu.ar/htm/ingenieria/cuadernos/archivos/3-p63-Rivadera.pdf
+
+> Amzi.com. Recuperado 11 Abril 2018, a partir de http://www.amzi.com/articles/code07_whitepaper.pdf
+
+> Castro, K., & Rojas, J. Programación Lógica. Ferestrepoca.github.io. Recuperado 11 Abril 2018, a partir de http://ferestrepoca.github.io/paradigmas-de-programacion/proglogica/logica_teoria/lang.html
+
+> Madruga, A. (2008). ¿Que es la programación lógica?. Soy un cibernético. Recuperado 11 Abril 2018, a partir de https://cibernetica.wordpress.com/2008/02/22/programacion-logica/
+
+> Cardona, J. (2015). Diposit.ub.edu. Recuperado 11 Abril 2018, a partir de http://diposit.ub.edu/dspace/bitstream/2445/64643/1/memoria.pdf
+
+> Programación Procedimental. (2013). prezi.com. Recuperado 11 Abril 2018, a partir de https://prezi.com/pa-pzgl9tnf2/programacion-procedimental/
+
+> Perez, I., & Monrroy, J. 1.1.2 Programación Procedimental. Cidecame.uaeh.edu.mx. Recuperado 11 Abril 2018, a partir de http://cidecame.uaeh.edu.mx/lcc/mapa/PROYECTO/libro32/autocontenido/autocon/112_program
+
+> Programación funcional. (2018). Ast.wikipedia.org. Recuperado 11 Abril 2018, a partir de https://ast.wikipedia.org/wiki/Programaci%C3%B3n_funcional
+
+> Programación dinámica. Es.slideshare.net. Recuperado 11 Abril 2018, a partir de https://es.slideshare.net/elmergabrielchanpech/programacin-dinmica-15433493
+
+> Quesada, V., & Vergara, J. PROGRAMACI�N DIN�MICA. Eumed.net. Recuperado 11 Abril2018, a partir de http://www.eumed.net/libros-gratis/2006c/216/1j.htm
+
+> Flores, I. (2015). Ingenieria.unam.mx. Recuperado 11 Abril 2018, a partir de http://www.ingenieria.unam.mx/sistemas/PDF/Avisos/Seminarios/SeminarioV/Sesion6_IdaliaFlores_20abr15.
+
+***
+
+
 
 
 
