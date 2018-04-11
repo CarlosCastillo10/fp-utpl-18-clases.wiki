@@ -78,6 +78,23 @@
 > <div align="center">
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Formula_PL.png">
 > </div>
+###   =>Características:
+> * Unificación de términos
+> * Mecanismos de inferencia automática
+> * Recursión como estructura de control básica
+> * Visión lógica de la computación
+
+> Las sentencias en los lenguajes declarativos se entienden sin necesidad de hacer referencia al nivel máquina. Un programa escrito en un lenguaje declarativo, por tanto, es, en sí mismo una descripción formal de la resolución de un programa.
+
+> Los conocimientos son representados en forma de regla del tipo antecedente consecuente. donde en el antecedente viene la descripción de un hecho y en el consecuente la acción a ejecutar la cual produce nuevos hechos 
+
+> Algunos de los lenguajes de programación donde se puede aplicar este paradigma son:
+> <div align="center">
+> <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Lenguajes_PL.png">
+> </div>
+
+
+
 
 
 
