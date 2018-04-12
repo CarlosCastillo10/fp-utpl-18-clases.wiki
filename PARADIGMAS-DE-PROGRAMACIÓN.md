@@ -36,7 +36,9 @@
 > <div align="center">
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Objeto_Atributos_Metodos.png">
 > </div>
-> Tanto el objeto como los atributos y sus métodos van incluidos dentro de la llamada **CLASE** . Una Clase es una plantilla que define las variables y los métodos que son comunes para todos los objetos de un cierto tipo.
+> Tanto el objeto como los atributos y sus métodos van incluidos dentro de la llamada **CLASE**.
+
+>  Una Clase es una plantilla que define las variables y los métodos que son comunes para todos los objetos de un cierto tipo.
 
 > <div align="center">
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Clase_Obejto.png">
@@ -81,7 +83,7 @@
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/Lenguajes_PF.png">
 > </div>
 ***
-## Programacón Lógica
+## Programación Lógica
 
 > Se basa en la declaración de hechos y reglas que permiten ir creando lo que para nosotros sería el conocimiento.
 > La ecuación de Robert Kowalski establece la idea esencial de la programación lógica:
