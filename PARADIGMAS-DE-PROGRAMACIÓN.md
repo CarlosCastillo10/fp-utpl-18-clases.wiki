@@ -63,6 +63,7 @@
 > <img src="https://github.com/CarlosCastillo10/fp-utpl-18-clases/raw/master/PF_Funciones.png">
 > </div>
 > los lenguajes de programación puramente funcionales tienen algunas características que los hacen tan únicos:
+
 > * * No hay ciclos. La programación funcional hace uso de la recursividad, que como ya vimos, es una herramienta muy poderosa cuando de expresar problemas se trata.
 
 > * * No hay variables ni asignaciones… o bueno, mejor dicho: inmutabilidad. Una vez que un valor ha sido establecido y almacenado este no puede ser cambiado a lo largo de la ejecución del programa del bloque del programa en el que fue definido.
